@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "savedAt": "2026-12-15T14:18:33.117Z",
+  "data": {
+    "operator": {
+      "name": "1",
+      "accountId": "VL-0420",
+      "tier": "A",
+      "avatar": "1",
+      "cycle": "12 / 2026",
+      "cycleRegion": "Q4 · TALOS REGION",
+      "networkStatus": "1",
+      "node": "07",
+      "announcement": "第 04 清算周期运行平稳"
+    },
+    "overview": {
+      "total": 10000000,
+      "deltaPercent": 0,
+      "portfolioId": "EFB-04-7701",
+      "creditLine": 500000,
+      "stats": [
+        {
+          "label": "可调度余额",
+          "value": 5000000
+        },
+        {
+          "label": "提丰DPS",
+          "value": 799
+        },
+        {
+          "label": "集成战略平均得分",
+          "value": 325
+        }
+      ],
+      "chart": {
+        "values": [
+          44.18,
+          45.02,
+          44.76,
+          46.31,
+          45.84,
+          47.52,
+          48.26
+        ],
+        "dates": [
+          "12.03",
+          "12.04",
+          "12.05",
+          "12.06",
+          "12.07",
+          "12.08",
+          "12.09"
+        ]
+      }
+    },
+    "contracts": [
+      {
+        "id": "YFHDLSD",
+        "borrower": "Lemoice",
+        "borrowerId": "001",
+        "company": "LEMOICE",
+        "companyCode": "LEMO",
+        "amount": 3200000,
+        "term": 8,
+        "rate": 1,
+        "repaid": 393600,
+        "progress": 13,
+        "status": "normal",
+        "period": "2",
+        "nextDue": "2026.12.22",
+        "nextPayment": 393600,
+        "signed": "2026.12.08",
+        "purpose": "新人贷款"
+      },
+      {
+        "id": "VJ6KXNM",
+        "borrower": "floor",
+        "borrowerId": "002",
+        "company": "Greenwich TeaHouse",
+        "companyCode": "TH",
+        "amount": 2000000,
+        "term": 4,
+        "rate": 3,
+        "repaid": 0,
+        "progress": 0,
+        "status": "normal",
+        "period": "1",
+        "nextDue": "12/20",
+        "nextPayment": 560000,
+        "signed": "2026.12.13",
+        "purpose": "印钞机（不知道在印什么）"
+      },
+      {
+        "id": "N1W7L0Z",
+        "borrower": "fosknat",
+        "borrowerId": "003",
+        "company": "WREZB",
+        "companyCode": "RHI",
+        "amount": 4000000,
+        "term": 8,
+        "rate": 1,
+        "repaid": 0,
+        "progress": 1,
+        "status": "normal",
+        "period": "1",
+        "nextDue": "12/21",
+        "nextPayment": 540000,
+        "signed": "2026.12.14",
+        "purpose": "发展贷款"
+      },
+      {
+        "id": "A16YGUX",
+        "borrower": "Shining_Empire",
+        "borrowerId": "004",
+        "company": "贩人口规划局",
+        "companyCode": "OO",
+        "amount": 3000000,
+        "term": 4,
+        "rate": 3,
+        "repaid": 0,
+        "progress": 1,
+        "status": "normal",
+        "period": "1",
+        "nextDue": "12/21",
+        "nextPayment": 840000,
+        "signed": "2026.12.14",
+        "purpose": "FK-794b的开采水资源建设"
+      }
+    ],
+    "application": {
+      "weeklyRate": 3,
+      "minAmount": 100000,
+      "maxAmount": 4000000,
+      "defaultAmount": 1000000,
+      "termOptions": [
+        4,
+        8,
+        12
+      ],
+      "defaultTerm": 8,
+      "reviewDays": 2,
+      "avgProcessingDays": 3,
+      "reviewNote": "审核结果将通过游戏内COM页面送达，请关注您的COM页面",
+      "estimateNote": "试算采用等额本金、剩余本金计息，仅供申请参考。实际利率与额度以审批结果为准。"
+    }
+  }
+}
